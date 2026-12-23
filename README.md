@@ -3,11 +3,13 @@
 <p align="center"><em>Lujiazui in Three Lights</em></p>
 
 <p align="center">
-  <a href="images/03-dusk.webp"><img src="images/03-dusk.webp" width="100%" alt="夕阳悬在上海中心左侧，黄浦江绕过陆家嘴，东方明珠在画面右侧亮起"></a><br>
-  00:34 · 日落，黄浦江在三座塔身后转弯
+  <strong><a href="https://www.bilibili.com/video/BV1EDUUzVEZQ/">▶ 在哔哩哔哩观看完整短片 · 60 秒</a></strong>
 </p>
 
-<!-- FILM_LINK -->
+<p align="center">
+  <a href="https://www.bilibili.com/video/BV1EDUUzVEZQ/" title="在哔哩哔哩观看《浦江三时 · 陆家嘴》"><img src="images/03-dusk.webp" width="100%" alt="点击观看完整短片。夕阳下，黄浦江绕过陆家嘴，东方明珠在画面右侧亮起"></a><br>
+  00:34 · 日落，黄浦江在三座塔身后转弯
+</p>
 
 <p align="center">
   <strong>三个时刻、三个视角、一座城市。</strong><br>
@@ -54,7 +56,7 @@
 
 ## 在 Blender 里重建陆家嘴
 
-我在 Codex 的协助下用 Python 搭建街区、设计运镜，再用 Blender Cycles 渲染。七幅画面均截自成片，点击可看原图。
+我在 Codex 的协助下用 Python 搭建街区、设计运镜，再用 Blender Cycles 渲染。七幅画面均截自成片，可查看[封面原图](images/03-dusk.webp)，或点击上方三组对照图放大。
 
 安装 Python 3 和 Blender 后，在仓库根目录运行这条命令，就能从封面机位开始。制作时使用 Blender 5.3.1。
 
