@@ -1,6 +1,20 @@
+# Keep generated projects, local downloads and rendered sequences out of Git.
 *
 !/.gitignore
 !/README.md
+!/THIRD_PARTY.md
+!/docs/
+!/docs/production.md
+!/data/
+!/data/pudong.json.gz
+!/data/belfast_sunset_puresky_1k.hdr
+!/data/skies.json
+!/src/
+!/src/*.py
+!/src/steady.cpp
+!/tools/
+!/tools/build.py
+!/tools/film.py
 !/images/
 !/images/01-day.webp
 !/images/02-day.webp
